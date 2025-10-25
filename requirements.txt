@@ -1,0 +1,6 @@
+deepeval
+rouge-score
+bert-score
+ollama
+openai
+requests
